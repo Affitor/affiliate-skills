@@ -495,6 +495,17 @@
       "author": "Affitor"
     },
     {
+      "name": "floo-deployer",
+      "slug": "floo-deployer",
+      "stage": "distribution",
+      "version": "1.0.0",
+      "description": "> Deploy affiliate landing pages and link hubs on Floo, the platform agents use to build and run production web apps. Triggers on: \"deploy to Floo\", \"host on Floo\", \"deploy my landing page on Floo\", \"put my bio link page on Floo\", \"Floo hosting\", \"deploy my affiliate site with my agent\", \"ship my landing page to production\", \"host my affiliate page with a database\", \"deploy a page that needs sign-in\", \"floo deployer\", \"publish my affiliate page on Floo\", \"run my site on Floo\".",
+      "path": "skills/distribution/floo-deployer",
+      "agent_compatible": true,
+      "tools": [],
+      "author": "Affitor"
+    },
+    {
       "name": "github-pages-deployer",
       "slug": "github-pages-deployer",
       "stage": "distribution",
